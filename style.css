@@ -1,0 +1,790 @@
+/* Reset & Base */
+
+html {
+    scroll-behavior: smooth;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+/* Header */
+.tp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #000;
+    color: #fff;
+}
+
+.menu-btn {
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.logo-box {
+    font-weight: 900;
+    font-size: 1.1rem;
+    letter-spacing: 1px;
+    background: #cc0000;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 6px;
+}
+
+.order-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: bold;
+    font-size: 0.7rem;
+    cursor: pointer;
+}
+
+/* Menu Banner */
+.menu-banner {
+    background: #cc0000;
+    color: white;
+    text-align: center;
+    padding: 35px 0;
+}
+
+.menu-banner h1 {
+    font-size: 2.8rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+/* Container */
+.tp-content {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+/* First Card */
+.menu-card {
+    background: #ffffff;
+    border: 1.5px solid #cc0000;
+    border-radius: 4px;
+    padding: 40px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+/* Aliments Section */
+.aliments-section {
+    margin-top: 40px;
+}
+
+.aliments-banner {
+    text-align: center;
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.aliments-banner h1 {
+    font-size: 2.3rem;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.divider-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.divider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.divider span {
+    display: block;
+    width: 100px;
+    height: 2px;
+    background: #000;
+}
+
+.divider i {
+    font-size: 1rem;
+    color: #000;
+    font-weight: bold;
+}
+
+/* Wrapper to position fries relative to the burger card */
+.aliment-card-wrapper {
+    position: relative;
+    width: 85%;
+    margin: 0 auto 30px auto;
+}
+
+/* Fries Corner Positioning (Top-Left of the card) */
+.fries-corner {
+    position: absolute;
+    top: -30px;
+    left: -20px;
+    width: 140px;
+    z-index: 10;
+}
+
+.fries-corner img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* Burger Card */
+.aliment-card {
+    background: #ffffff;
+    border: 1.5px solid #cc0000;
+    border-radius: 4px;
+    width: 100%;
+    padding: 35px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.badge {
+    display: inline-block;
+    border: 1.5px solid #cc0000;
+    color: #cc0000;
+    font-weight: bold;
+    padding: 6px 16px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    border-radius: 20px;
+}
+
+.menu-card h2 {
+    color: #000;
+    font-size: 2.3rem;
+    font-weight: 900;
+    margin-bottom: 20px;
+    line-height: 1.15;
+}
+
+.aliment-card h2 {
+    color: #cc0000;
+    font-size: 2rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+.menu-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #333;
+    margin-bottom: 30px;
+    padding: 0 10px;
+}
+
+.aliment-card p {
+    font-size: 0.9rem;
+    line-height: 1.4;
+    color: #333;
+    margin-bottom: 20px;
+    padding: 0 5px;
+}
+
+.card-img img {
+    width: 100%;
+    max-height: 180px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* Buttons */
+.btn-red {
+    display: block;
+    width: 100%;
+    background: #cc0000;
+    color: white;
+    padding: 16px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    text-transform: uppercase;
+    transition: background 0.2s;
+    margin-bottom: 15px;
+}
+
+.btn-discover {
+    display: block;
+    width: 100%;
+    background: #cc0000;
+    color: white;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    text-transform: uppercase;
+    transition: background 0.2s;
+}
+
+.btn-red:hover, .btn-discover:hover {
+    background: #a30000;
+}
+
+.btn-red-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    background: #cc0000;
+    color: white;
+    padding: 16px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.95rem;
+    border-radius: 8px;
+    text-transform: uppercase;
+    transition: background 0.2s;
+}
+
+.btn-red-icon:hover {
+    background: #a30000;
+}
+
+/* تعديل مكان الفريت باش تجي لتحت الجانب الأيسر ديال الكادر */
+.aliment-card-wrapper {
+    position: relative;
+    max-width: 480px;
+    width: 85%;
+    margin: 40px auto 30px auto; /* زدنا المساحة الفوق باش تلقى فين تبرك الفريت */
+}
+
+.fries-bottom-left {
+    position: absolute;
+    bottom: -35px; /* هبطناها لتحت الكادر */
+    left: -25px;  /* جهة اليسار */
+    width: 130px;
+    z-index: 10;
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* تعديل مكان الفريت باش تجي في الزاوية اليسرى الفوقانية ديال الكادر بحال التصويرة */
+.aliment-card-wrapper {
+    position: relative;
+    max-width: 480px;
+    width: 85%;
+    margin: 50px auto 30px auto; /* مساحة من الفوق باش تلقى فين تستف الفريت */
+}
+
+.fries-bottom-left {
+    position: absolute;
+    top: -45px;   /* طلعت لفوق بجانب الكادر من الفوق */
+    left: -25px;  /* جهة اليسار */
+    width: 140px;
+    z-index: 10;
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* تعديل مكان الفريت باش تهبط تحت العنوان وتحت الخطوط وتجي في الجانب الأيسر للكادر من التحت شوية */
+.aliment-card-wrapper {
+    position: relative;
+    max-width: 480px;
+    width: 85%;
+    margin: 30px auto;
+}
+
+.fries-bottom-left {
+    position: absolute;
+    top: 20px;    /* هبطناها لتحت بعيدة على العنوان والفوق */
+    left: -35px;  /* جهة اليسار خارج الكادر */
+    width: 140px;
+    z-index: 10;
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* تعديل مكان الفريت باش تهبط تحت العنوان وتحت الخطوط وتجي في الجانب الأيسر للكادر من التحت شوية */
+.aliment-card-wrapper {
+    position: relative;
+    max-width: 480px;
+    width: 85%;
+    margin: 30px auto;
+}
+
+.fries-bottom-left {
+    position: absolute;
+    top: 20px;    /* هبطناها لتحت بعيدة على العنوان والفوق */
+    left: -35px;  /* جهة اليسار خارج الكادر */
+    width: 140px;
+    z-index: 10;
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* غير هاد الكود في الـ CSS باش تدخل الفريت لداخل المربع */
+.fries-bottom-left {
+    position: absolute;
+    top: 10px;    /* دخلناها لداخل المربع بشوية من الفوق */
+    left: 10px;   /* دخلناها لداخل المربع من اليسار */
+    width: 120px; /* صغرناها باش تجي متناسقة داخل المربع */
+    z-index: 10;
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* هاد الكود غيخلي الفريت تجي "مورا" الكادر وتبان غير الجنيبات ديالها */
+.aliment-card-wrapper {
+    position: relative;
+    max-width: 480px;
+    width: 85%;
+    margin: 60px auto 30px auto; /* زدنا مساحة الفوق باش الفريت تبان من مورا الكادر */
+}
+
+.fries-bottom-left {
+    position: absolute;
+    top: -40px;   /* الفريت غتكون طالعة شوية من مورا الكادر */
+    left: -40px;  /* غتكون مدفوعة لليسار باش تبان من الجنب */
+    width: 150px;
+    z-index: -1;  /* هاد الـ z-index: -1 هو اللي غيخليها "مورا" الكادر */
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+body {
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    background-color: #ffffff; /* هنا بدلنا اللون باش يولي أبيض كامل */
+    color: #333;
+}
+
+/* الفريت دخلناها لداخل لليسار وكبرناها */
+.fries-bottom-left {
+    position: absolute;
+    top: -20px;   /* خليناها طالعة شوية من الفوق */
+    left: -30px;  /* دخلناها لداخل جهة اليسار باش تغطي طرف من الكادر */
+    width: 180px; /* كبرنا العرض ديالها */
+    z-index: -1;  /* بقات مورا الكادر */
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* الفريت خرجت شوية على زاوية اليمين من مورا الكادر */
+.fries-bottom-left {
+    position: absolute;
+    top: -20px;   /* طالعة لفوق شوية من الزاوية */
+    right: -25px; /* خرجت على الجنب الأيمن ديال الكادر من موراها */
+    left: auto;   
+    width: 150px; 
+    z-index: -1;  /* باقة مورا الكادر */
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(10deg);
+}
+
+/* الفريت خرجت كتر على الجنب الأيمن من مورا الكادر */
+.fries-bottom-left {
+    position: absolute;
+    top: -25px;   /* طالعة الفوق شوية */
+    right: -45px; /* خرجناها كتر على اليمين */
+    left: auto;   
+    width: 150px; 
+    z-index: -1;  /* باقة مورا الكادر */
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(10deg);
+}
+
+/* الفريت خرجت كتر على الجنب الأيسر من مورا الكادر */
+.fries-bottom-left {
+    position: absolute;
+    top: -25px;   /* طالعة الفوق شوية */
+    left: -45px;  /* خرجناها كتر على اليسار */
+    right: auto;  
+    width: 150px; 
+    z-index: -1;  /* باقة مورا الكادر */
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* زيادة إخراج الفريت أكثر نحو الجنب الأيسر من وراء الكادر */
+.fries-bottom-left {
+    position: absolute;
+    top: -20px;   /* طالعة الفوق بشوية */
+    left: -80px;  /* خرجناها كتر وكتير على اليسار */
+    right: auto;  
+    width: 160px; /* الحجم ديالها باش تبقى باينة ومزيانة */
+    z-index: -1;  /* باقة مورا الكادر */
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* إخراج الفريت بشكل أكبر بكثير نحو الجنب الأيسر من وراء الكادر */
+.fries-bottom-left {
+    position: absolute;
+    top: -35px;   
+    left: -95px;  /* زدنا خرجناها لليسار بزاف */
+    right: auto;  
+    width: 170px; /* كبرناها شوية باش توازن مع الخروج */
+    z-index: -1;  /* باقة مورا الكادر */
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* تصغير حجم الفريت وتقريبها شوية */
+.fries-bottom-left {
+    position: absolute;
+    top: -40px;   
+    left: -110px; /* نقصنا من الخروج ديالها لليسار شوية */
+    right: auto;  
+    width: 200px; /* نقصنا من الحجم ديالها (ردناها 200px) */
+    z-index: -1;  /* باقة مورا الكادر */
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* طلّعنا الفريت لفوق شوية */
+.fries-bottom-left {
+    position: absolute;
+    top: -60px;   /* زدنا طلعناها لفوق (كانت -40px) */
+    left: -110px; 
+    right: auto;  
+    width: 200px; 
+    z-index: -1;  /* باقة مورا الكادر */
+}
+
+.fries-bottom-left img {
+    width: 100%;
+    object-fit: contain;
+    transform: rotate(-10deg);
+}
+
+/* تدوير الجناب ديال الكادر ديال البرغر */
+.aliment-card {
+    background: #ffffff;
+    border: 1.5px solid #cc0000;
+    border-radius: 20px; /* هنا قاديت التدوير ديال الجناب (تقدر تنقص أو تكبر الرقم حسب الرغبة) */
+    width: 100%;
+    padding: 35px 20px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* نقصنا من المساحة والمسافة الفاصلة بين الكاردات */
+.aliment-card-wrapper {
+    position: relative;
+    max-width: 480px;
+    width: 85%;
+    margin: 15px auto; /* نقصنا من الفوق والتحت باش يقربو لبعضياتهم */
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* تنسيق المنيو ديال البرغر المنبثق */
+.burgers-dropdown-menu {
+    background: #ffffff;
+    border: 2px solid #cc0000;
+    border-radius: 12px;
+    padding: 20px;
+    margin-top: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.menu-title {
+    color: #000;
+    font-size: 1.4rem;
+    font-weight: 900;
+    text-align: center;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.burger-option-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10px;
+    border-bottom: 1px solid #eee;
+    gap: 15px;
+}
+
+.burger-option-card:last-child {
+    border-bottom: none;
+}
+
+.burger-info h4 {
+    color: #cc0000;
+    font-size: 1.1rem;
+    font-weight: 900;
+    margin-bottom: 5px;
+}
+
+.burger-info p {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.burger-price {
+    font-weight: bold;
+    color: #000;
+    font-size: 0.95rem;
+}
+
+.btn-add-burger {
+    background: #cc0000;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    font-weight: bold;
+    font-size: 0.8rem;
+    border-radius: 6px;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background 0.2s;
+    white-space: nowrap;
+}
+
+.btn-add-burger:hover {
+    background: #a30000;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* تنسيق البارتي الجديدة في صفحة البرغر */
+.burger-hero-section {
+    width: 100%;
+    background-color: #cc0000;
+}
+
+.hero-video-container {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+    background: #000;
+}
+
+.hero-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-red-box {
+    background-color: #cc0000;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-red-box h1 {
+    font-size: 2.2rem;
+    font-weight: 900;
+    line-height: 1.15;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.hero-red-box p {
+    font-size: 1rem;
+    line-height: 1.5;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* ==========================================
+   SECTION PRODUCTS (FIVE GUYS STYLE)
+   ========================================== */
+
+.products-section {
+    padding: 40px 20px;
+    text-align: center;
+    background-color: #fcfcfc;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Title */
+.section-title {
+    font-size: 2rem;
+    font-weight: 900;
+    color: #000;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 5px;
+}
+
+/* Divider Line with // */
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+.divider .line {
+    width: 70px;
+    height: 2px;
+    background-color: #000;
+}
+
+.divider .slashes {
+    font-weight: 900;
+    font-size: 1.1rem;
+    color: #000;
+}
+
+/* Product Card Container */
+.products-container {
+    display: flex;
+    justify-content: center;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+.product-card {
+    background: #ffffff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    text-align: center;
+}
+
+.product-image-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.product-info {
+    padding: 25px 20px 20px 20px;
+}
+
+.product-title {
+    color: #d00b2c; /* الأحمر ديال Five Guys */
+    font-size: 2rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    letter-spacing: 0.5px;
+}
+
+.product-description {
+    font-size: 0.95rem;
+    color: #222;
+    line-height: 1.5;
+    margin-bottom: 25px;
+    font-weight: 500;
+}
+
+/* Order Button */
+.btn-commander {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #d00b2c;
+    color: #ffffff;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 1.05rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-commander:hover {
+    background-color: #b00823;
+}
+
+.btn-commander:active {
+    transform: scale(0.98);
+}
+
+.btn-commander .btn-icon {
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+    padding-left: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.btn-commander i {
+    font-size: 1.1rem;
+}
+
